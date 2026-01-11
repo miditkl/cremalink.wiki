@@ -6,7 +6,7 @@ pip install cremalink
 
 Or from the repository:
 ```
-git clone https://github.com/yourusername/cremalink.git
+git clone https://github.com/miditkl/cremalink.git
 cd cremalink
 pip install -e .
 ```
