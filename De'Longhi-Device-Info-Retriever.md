@@ -1,4 +1,4 @@
-[delonghi_device_info.py](https://gist.github.com/miditkl/f44cd08bd0c47982fcdb67c7451a939a)
+# [delonghi_device_info.py](https://gist.github.com/miditkl/f44cd08bd0c47982fcdb67c7451a939a)
 ---
 This script logs into your De'Longhi account, retrieves an authentication token, and then fetches information about your registered coffee machines or other De'Longhi comfort devices. It's designed as a simple, command-line tool that leaves no trace on your system, as it cleans up the temporary token file it creates.
 
