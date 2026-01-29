@@ -37,3 +37,5 @@ if __name__ == "__main__":
 ```
 
 Save this key! You will need it to configure the local server.
+
+If you need extensive information: 
