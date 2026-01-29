@@ -38,4 +38,4 @@ if __name__ == "__main__":
 
 Save this key! You will need it to configure the local server.
 
-If you need extensive information: 
+If you need extensive information: [De'Longhi Device Info Retriever](url)
